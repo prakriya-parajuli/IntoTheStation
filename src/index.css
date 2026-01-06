@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+     @tailwind base;
+     @tailwind components;
+     @tailwind utilities;
+
+     .bg-hero {
+       background: linear-gradient(
+         135deg,
+         rgba(255, 255, 255, 0.927),
+         rgba(255, 255, 255, 0.927)
+       );
+       backdrop-filter: blur(10px);
+       -webkit-backdrop-filter: blur(10px);
+     }
+
+     .second-section {
+       width: 100%;
+       max-width: 2017px;
+       height: 505px;
+       background: linear-gradient(180deg, #ffffff 0%, 100%);
+       transition: all 300ms ease-in-out;
+     }
